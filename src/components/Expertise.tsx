@@ -2,32 +2,35 @@ import React from "react";
 import '@fortawesome/free-regular-svg-icons'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faReact, faDocker, faPython } from '@fortawesome/free-brands-svg-icons';
+import { faBullseye, faRocket, faLightbulb, faUserGraduate, faChartLine, faPuzzlePiece } from '@fortawesome/free-solid-svg-icons';
+
+
 import Chip from '@mui/material/Chip';
 import '../assets/styles/Expertise.scss';
 
 const labelsFirst = [
+    "Nextjs",
     "React",
     "TypeScript",
     "JavaScript",
     "HTML5",
     "CSS3",
-    "SASS",
-    "Flask",
-    "Python",
-    "SQL",
-    "PostgreSQL",
-    "Postman"
+    "Firebase",
+    "Supabase",
+    "MySQL",
+    "MongoDB",
 ];
 
 const labelsSecond = [
-    "Git",
-    "GitHub Actions",
-    "Docker",
+    "OpenAI",
+    "GitHub",
+    "Bots",
     "AWS",
-    "Azure",
-    "Linux",
+    "Vercel",
+    "Cpanels",
     "Snowflake",
-    "Pandas",
+    "Extensions",
+    "Shopify",
     "Selenium",
 ];
 
@@ -45,12 +48,12 @@ function Expertise() {
     return (
     <div className="container" id="expertise">
         <div className="skills-container">
-            <h1>Expertise</h1>
+            <h1>About me</h1>
             <div className="skills-grid">
                 <div className="skill">
                     <FontAwesomeIcon icon={faReact} size="3x"/>
                     <h3>Full Stack Web Development</h3>
-                    <p>I have built a diverse array of web applications from scratch using modern technologies such as React and Flask. I have a strong proficiency in the SDLC process and frontend + backend development.</p>
+                    <p>After passing out my High School, I decided to pursue my passion for programming. I enrolled in a coding bootcamp and learned full-stack web development. My favorite part of programming is the problem-solving aspect. I love the feeling of finally figuring out a solution to a problem. My core stack is React, Next.js, Node.js, and MySQL. I am also familiar with TypeScript and Prisma. I am always looking to learn new technologies. I am currently looking for a full-time position as a software developer.</p>
                     <div className="flex-chips">
                         <span className="chip-title">Tech stack:</span>
                         {labelsFirst.map((label, index) => (
@@ -60,9 +63,10 @@ function Expertise() {
                 </div>
 
                 <div className="skill">
-                    <FontAwesomeIcon icon={faDocker} size="3x"/>
-                    <h3>DevOps & Automation</h3>
-                    <p>Once the application is built, I help clients set up DevOps testing, CI/CD pipelines, and deployment automation to support the successful Go-Live.</p>
+                    <FontAwesomeIcon icon={faPuzzlePiece} size="3x"/>
+                    <h3>Solving Problems</h3>
+                    <p>I currently work with small businesses and private clients to solve their problems through simple systems and automation. I enjoy tackling real challenges in my community while creating profitable solutions.
+This year, I’ve successfully completed several projects that have satisfied my clients and helped them achieve their goals.</p>
                     <div className="flex-chips">
                         <span className="chip-title">Tech stack:</span>
                         {labelsSecond.map((label, index) => (
@@ -72,15 +76,15 @@ function Expertise() {
                 </div>
 
                 <div className="skill">
-                    <FontAwesomeIcon icon={faPython} size="3x"/>
-                    <h3>GenAI & LLM</h3>
-                    <p>Stay relevant in the market by leveraging the latest AI models in your projects. I have professional experience building enterprise grade GenAI-enabled solutions to empower intelligent decision making.</p>
-                    <div className="flex-chips">
+                    <FontAwesomeIcon icon={faRocket} size="3x"/>
+                    <h3>Career Vision</h3>
+                    <p>I am dedicated to continuous professional growth. My goal is to acquire new skills, collaborate with experienced professionals, and contribute to impactful, large-scale projects. Through consistent learning and teamwork, I aim to strengthen my expertise and build a lasting career in this field.</p>
+                    {/* <div className="flex-chips">
                         <span className="chip-title">Tech stack:</span>
                         {labelsThird.map((label, index) => (
                             <Chip key={index} className='chip' label={label} />
                         ))}
-                    </div>
+                    </div> */}
                 </div>
             </div>
         </div>
